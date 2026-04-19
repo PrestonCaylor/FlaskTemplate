@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+<h4>Minimal Flask app template.</h4>
+
+<h3>Setup</h3>
+
+<pre><code class="language-bash">python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+</code></pre>
+
+<h3>Run</h3>
+
+<pre><code class="language-bash">python app.py
+</code></pre>
+
+<h3>Files</h3>
+
+<ul>
+    <li>[app.py](app.py) — application entry</li>
+    <li>[templates/base.html](templates/base.html) — base template</li>
+    <li>[templates/index.html](templates/index.html) — example page</li>
+    <li>[static/CSS/style.css](static/CSS/style.css) — example stylesheet</li>
+</ul>
+<br>
+<a href="/"><button id="readme">BACK</button></a>
+{% endblock %}

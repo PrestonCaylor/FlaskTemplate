@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Flask App{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/style.css', v=1) }}">
+  </head>
+  <body>
+    <header>
+      <h1>Flask Template</h1>
+    </header>
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+    <br><hr><br>
+    <footer>
+      <small>© Preston Caylor - With the help of generative AI</small>
+    </footer>
+  </body>
+</html>
