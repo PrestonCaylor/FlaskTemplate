@@ -1,7 +1,7 @@
 # Flask Template
+Need a basic template for a Flask Application? I got you covered. With the help of generative AI, I created an easy to navagate Flask Template to use for any application.
 
-Minimal Flask app template.
-
+#The basics
 Setup
 
 ```bash
